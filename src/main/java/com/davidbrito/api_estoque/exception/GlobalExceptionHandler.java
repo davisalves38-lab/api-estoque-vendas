@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.servlet.resource.NoResourceFoundException;
+import org.springframework.security.core.AuthenticationException;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -52,6 +53,11 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(NoResourceFoundException.class)
     public ResponseEntity<ErroResponseDTO> tratarRotaInexistente(NoResourceFoundException ex){
         return montarResposta(HttpStatus.NOT_FOUND, "Rota não encontrada", List.of());
+    }
+
+    @ExceptionHandler(AuthenticationException.class)
+    public ResponseEntity<ErroResponseDTO> tratarFalhaAutenticacao(AuthenticationException ex){
+        return montarResposta(HttpStatus.UNAUTHORIZED, "Login ou senha inválida", List.of());
     }
 
     private ResponseEntity<ErroResponseDTO> montarResposta(HttpStatus status, String mensagem,
