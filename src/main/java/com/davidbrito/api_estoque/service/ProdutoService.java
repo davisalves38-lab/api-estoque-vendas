@@ -58,7 +58,6 @@ public class ProdutoService {
 
    private void preencherDados(Produto produto, ProdutoRequestDTO dados){
         validarPreco(dados);
-        produto.setNome(dados.nome());
 
         produto.setNome(dados.nome());
         produto.setDescricao(dados.descricao());
