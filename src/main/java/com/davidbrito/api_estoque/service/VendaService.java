@@ -45,7 +45,7 @@ public class VendaService {
             int quantidade = itemDados.quantidade();
             if (produto.getQuantidadeEstoque() < quantidade) {
                 throw new RegraNegocioException(
-                        "Estoque insulficiente para o produto " + produto.getNome()
+                        "Estoque insuficiente para o produto " + produto.getNome()
                                 + ". Disponível: " + produto.getQuantidadeEstoque()
                                 + ", solicitado: " + quantidade);
             }
