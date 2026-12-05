@@ -10,8 +10,8 @@ API REST para controle de estoque e vendas de uma loja, desenvolvida com **Java 
 - [x] CRUD de produtos
 - [x] Validações e tratamento de erros
 - [x] Categorias, vendas e controle de estoque
-- [ ] Autenticação com Spring Security e JWT
-- [ ] Testes automatizados com JUnit e Mockito
+- [x] Autenticação com Spring Security e JWT
+- [x] Testes automatizados com JUnit e Mockito
 - [ ] Documentação com Swagger e execução com Docker
 
 ## Tecnologias
