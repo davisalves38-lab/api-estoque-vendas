@@ -2,8 +2,8 @@ package com.davidbrito.api_estoque.controller;
 
 import com.davidbrito.api_estoque.dto.CategoriaRequestDTO;
 import com.davidbrito.api_estoque.dto.CategoriaResponseDTO;
-import com.davidbrito.api_estoque.repository.ProdutoRepository;
 import com.davidbrito.api_estoque.service.CategoriaService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +12,7 @@ import org.springframework.web.util.UriComponentsBuilder;
 import java.net.URI;
 import java.util.List;
 
+@Tag(name = "Categorias", description = "Cadastro e consulta de categorias")
 @RestController
 @RequestMapping("/categorias")
 public class CategoriaController {

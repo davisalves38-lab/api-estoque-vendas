@@ -4,6 +4,7 @@ package com.davidbrito.api_estoque.controller;
 import com.davidbrito.api_estoque.dto.ProdutoRequestDTO;
 import com.davidbrito.api_estoque.dto.ProdutoResponseDTO;
 import com.davidbrito.api_estoque.service.ProdutoService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,6 +13,7 @@ import org.springframework.web.util.UriComponentsBuilder;
 import java.net.URI;
 import java.util.List;
 
+@Tag(name = "Produtos", description = "Cadastro e consulta de produtos")
 @RestController
 @RequestMapping("/produtos")
 public class ProdutoController {
